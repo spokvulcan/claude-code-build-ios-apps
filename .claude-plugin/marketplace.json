@@ -1,0 +1,16 @@
+{
+  "name": "spokvulcan-plugins",
+  "owner": {
+    "name": "spokvulcan"
+  },
+  "description": "iOS development plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "build-ios-apps",
+      "source": "./",
+      "description": "Build, refine, and debug iOS apps with App Intents, SwiftUI, Liquid Glass, performance/leak profiling, and XcodeBuildMCP simulator workflows.",
+      "category": "Coding",
+      "keywords": ["ios", "swift", "swiftui", "xcode", "performance", "debugging"]
+    }
+  ]
+}

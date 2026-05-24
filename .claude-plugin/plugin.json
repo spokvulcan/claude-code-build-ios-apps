@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "build-ios-apps",
+  "displayName": "Build iOS Apps",
+  "version": "0.1.0",
+  "description": "Build iOS apps with workflows for App Intents, SwiftUI UI work, refactors, performance profiling, leak investigation, and simulator debugging.",
+  "author": {
+    "name": "spokvulcan"
+  },
+  "homepage": "https://github.com/spokvulcan/claude-code-build-ios-apps",
+  "repository": "https://github.com/spokvulcan/claude-code-build-ios-apps",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "swift",
+    "swiftui",
+    "app-intents",
+    "shortcuts",
+    "siri",
+    "spotlight",
+    "xcode",
+    "performance",
+    "debugging"
+  ]
+}
